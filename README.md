@@ -1,5 +1,6 @@
-# Web_Horse5
+# TaGaDa
 
+Bienvenue dans TaGaDa !
 
 On souhaite développer un site permettant de simuler un jeu de gestion équestre.  On explicitera les fonctionnalités au fur et à mesure due l'avancement du projet.
 
@@ -7,7 +8,7 @@ On souhaite développer un site permettant de simuler un jeu de gestion équestr
    Morgan Malle
    Eya Rekik
    Ahmadou Cherif Dia
-coucou
+
   Technologies utilisées:
     Fill along the project
 
